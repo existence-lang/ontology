@@ -3,7 +3,7 @@
     "cited_by": [
       "attention-schema"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "935c6a950799e12ffdebd4fca508c0eee8853b94b5428bcc39c3deab9452d128",
     "quotes": {
@@ -15,9 +15,9 @@
     "cited_by": [
       "aesthetics"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "f12200c11222f41bbce5602f25dad85f6327cd3c073f8838899e96b3c21445d4",
+    "content_sha256": "de1cce74c95187ccf1f5e8fad6ecf42b4c35ca9f22d56e31155a1b8f4dfed9ca",
     "quotes": {
       "aesthetics": "archived"
     },
@@ -29,7 +29,7 @@
     "cited_by": [
       "agree"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "3462f14e3b31f87073095b0a17a6272df9d43a928cd53a3c4d9bb69926b2b47e",
     "quotes": {
@@ -43,9 +43,9 @@
     "cited_by": [
       "algorithm"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "e9f83cf7394d7fe563f72491a85b3adca559d6e28f734e68fd972a6022270836",
+    "content_sha256": "79229a4e4d1bfd8cadcc112fb541895e9a46d91a73542ad79977c07572ae9a7b",
     "quotes": {
       "algorithm": "missing"
     },
@@ -55,9 +55,9 @@
     "cited_by": [
       "animism"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "48ba612eb22950f586ad8e7e24be79fd6f7afada6e0396020cbce5b50cff58d9",
+    "content_sha256": "d0a840c2c18d6ca866e7018c994e0687c2a19ab4d27456848a5f3511fd607fdf",
     "quotes": {
       "animism": "archived"
     },
@@ -69,9 +69,9 @@
     "cited_by": [
       "axiology"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "8fa16ea216d4cec4bae342294521cee39dacfbafb316ff03d743261ae65aa158",
+    "content_sha256": "677ac058048c0be09b2cd1996c571761b9a05626796508f196f89502820dfe2c",
     "quotes": {
       "axiology": "archived"
     },
@@ -84,9 +84,9 @@
       "belief",
       "belief-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "4cbb6235b361521d3e7b06b78f9aaf7804ac80550a0a5f9d7c4a73f878bf97c6",
+    "content_sha256": "3c623836c059a1bcd3fc1f48b3d835b1a3816cf6ace7528b2969b4acb964a0ab",
     "quotes": {
       "belief": "archived",
       "belief-system": "archived"
@@ -99,7 +99,7 @@
     "cited_by": [
       "category-theory"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "cf0e09e3305db7353e78cd58d9ca2e321f6c4b3c82b45a7c9d93f05245faed0f",
     "quotes": {
@@ -113,7 +113,7 @@
     "cited_by": [
       "coercion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "d7ceec88c383dcb43b97075df4b77e7c3a87e19b9df12ddea35e71e732ac82f6",
     "quotes": {
@@ -127,9 +127,9 @@
     "cited_by": [
       "compassion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "97a6d3b562a8632fd89545582ffa11fbc69ee9a6653313b423ebe884eda4e825",
+    "content_sha256": "14a0b0d612ff7c0cb11baf9ce2d47c461f63ae0d34b43b01baaa274e25ad7915",
     "quotes": {
       "compassion": "archived"
     },
@@ -141,9 +141,9 @@
     "cited_by": [
       "conceptual-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "2bf56b8fb5796184ff956c5645b00c4ee83e8d22f7b21e060679cebfe8f06cdf",
+    "content_sha256": "e55aec04d79ef90926fe222f9d94b266f6d7ae392a3214687ea505a7aa82781b",
     "quotes": {
       "conceptual-system": "archived"
     },
@@ -155,7 +155,7 @@
     "cited_by": [
       "create"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "0d37b162091f016038c7f7ec4a326374df0a5ec63a3ab357fbc784d5b8b5a40b",
     "quotes": {
@@ -167,9 +167,9 @@
     "cited_by": [
       "create"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "356cc5d44c5bee3b8b5656b1c36a88ddad0d80b631c2a7a84d458d1972865d2e",
+    "content_sha256": "780d51c3639aafc6de778042ddf1e2453f58ecfee0cfc720f8d5cc5e5495434c",
     "quotes": {
       "create": "archived"
     },
@@ -181,9 +181,9 @@
     "cited_by": [
       "definition"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "ae36838745bee96254f5c2d8073316998709a152fbb9266badfd373c78eb2cf2",
+    "content_sha256": "f7af206a253c652929eee6922354a7bdfd675bdb4a454ca85f51dde03687b2d6",
     "quotes": {
       "definition": "archived"
     },
@@ -195,7 +195,7 @@
     "cited_by": [
       "domain-driven-design"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "0a8fb5d78cdb6c4011bf596ed17301327d7238f5c18870259a58a5f051cbcf64",
     "quotes": {
@@ -209,9 +209,9 @@
     "cited_by": [
       "epistemology"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "cd4b00bbc9d06fc78eb28ece0e1e8b87b9636035276fb8c0ad39de7e43bdb729",
+    "content_sha256": "d328ae9397c39c862457e86b7b52c3df8ecf33fca2eec11fbaf2cbdf085efcbd",
     "quotes": {
       "epistemology": "archived"
     },
@@ -223,9 +223,9 @@
     "cited_by": [
       "ethics"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "fc5de30f53bd2f975e303f37d28c35f13aa501509184803c513e0e01475a1467",
+    "content_sha256": "0b1f92f7ef64402f2bfe24f40a7121d0c9a10c853daccc3c68f4d573947004ca",
     "quotes": {
       "ethics": "archived"
     },
@@ -237,7 +237,7 @@
     "cited_by": [
       "evolutionary-linguistics"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "91a84b6a89b891a6649b61494a1418dd98e1abb846ae7ccdcc41b0a8a513d04c",
     "quotes": {
@@ -251,7 +251,7 @@
     "cited_by": [
       "faith"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "926e0e8f9c903751153ad960db11f42d03e4d6e9f5a1de23deef9245f70c66cd",
     "quotes": {
@@ -265,7 +265,7 @@
     "cited_by": [
       "feeling"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "f66e617ccbe5c50c5f0f1b67eb22f262103c7bbb1a56b2e69cac1ce79fde6dab",
     "quotes": {
@@ -279,9 +279,9 @@
     "cited_by": [
       "inertia"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "84b6ff5cb209bf20c795fca586ed8043e294c8723a78a3f6a976baf4a6732271",
+    "content_sha256": "5232659be4cdcdccd1027597788b190f98edd16248ffd6eb7234ab9bc59c8e07",
     "quotes": {
       "inertia": "archived"
     },
@@ -293,7 +293,7 @@
     "cited_by": [
       "integrity"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "00586e3ee3777f23b4850148357e2d640d4e5a698040fc04748ba54ef12751a0",
     "quotes": {
@@ -307,7 +307,7 @@
     "cited_by": [
       "judgement"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "6acae7b101a6885dba4035fdc452eb84a8db9217ba2151af94e2a8eb3e0132d0",
     "quotes": {
@@ -321,9 +321,9 @@
     "cited_by": [
       "presence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "bb3a94b6798119df676213e89714c96b36241c4476556056626068a185e8b36c",
+    "content_sha256": "39787830439bd12a93994cfb35fc6561a35a0ef7cb5af2c9f43d041b54beb772",
     "quotes": {
       "presence": "archived"
     },
@@ -335,9 +335,9 @@
     "cited_by": [
       "natural-law"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "fa21b1e6e833d61ce5662f1ac2abb370d0e17950635f95b8802df88fe6dd7668",
+    "content_sha256": "ae9d7e069f6b5f2505906f0438ebd6083d94aa80253fdb3c745bcb6a2b225c1a",
     "quotes": {
       "natural-law": "archived"
     },
@@ -349,7 +349,7 @@
     "cited_by": [
       "nature"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "a0ff801f5ad79a62dd63939749284b7e3bfef072d54f553ef327c47b7810914f",
     "quotes": {
@@ -363,9 +363,9 @@
     "cited_by": [
       "ontology"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "a0d8cbf5246a31445ddc599361ec9b033530504dc11af8b5f27cb49aca8c831a",
+    "content_sha256": "7b892915dc7f020fac1a6e303725d95866ee0b950fb07e1bd57ea4a7b45b3d58",
     "quotes": {
       "ontology": "archived"
     },
@@ -377,7 +377,7 @@
     "cited_by": [
       "physical-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c6c86c183829b634f185137363b7d114d17777b06121d6f9368c027eddacf858",
     "quotes": {
@@ -391,9 +391,9 @@
     "cited_by": [
       "prejudice"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "672c5a7e7b4355d25f3865bf8389bf8ccdb9b62bfca1cdd5de9ca76ee2ac1d6c",
+    "content_sha256": "b4377453c28519567b847d6a4487f0eec9ff8e1ec560fedef10324f1f0378453",
     "quotes": {
       "prejudice": "archived"
     },
@@ -405,9 +405,9 @@
     "cited_by": [
       "religion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "33740745238354daa40058902168d41fa395922ae1646c21ed5757589b6d4747",
+    "content_sha256": "1f7c8ff9069ad755404ff0b0220bc8aeabbcbf25722cbd401a3beea85ab70d2c",
     "quotes": {
       "religion": "archived"
     },
@@ -419,7 +419,7 @@
     "cited_by": [
       "respect"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "537ff8ffd298b241c3f2ff4af262ffe795f301e8db360b66ca5204cd2872b17e",
     "quotes": {
@@ -433,7 +433,7 @@
     "cited_by": [
       "compassion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "d41f465f45ff1781b7cae3fb697deb66a5f332d9aba10732f217118757e7e0c7",
     "quotes": {
@@ -447,9 +447,9 @@
     "cited_by": [
       "sexual-reproduction"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "6f0f9484475934030f6448cd4c92f6478edcd909aa73cb5a31489c18b6fc9629",
+    "content_sha256": "d40f31b384d304ac9e9b535dec782551f256d03cafe6e3df279919ebf58e1818",
     "quotes": {
       "sexual-reproduction": "present"
     },
@@ -459,7 +459,7 @@
     "cited_by": [
       "inertia"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "53f003a2dcb56409c8f00ee2e33b0b9beaec780c1ff1c01006a6970b795ab9ee",
     "quotes": {
@@ -473,7 +473,7 @@
     "cited_by": [
       "type"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "320f2db0f23131e14ddb652edab26978ae6e43eb0bd3fd4b6386321b38d67413",
     "quotes": {
@@ -487,7 +487,7 @@
     "cited_by": [
       "universal-set"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c3a759f1b473161f7fc7c26fd9e6d1ee4ae5c5976992c7733e68db5524f122c2",
     "quotes": {
@@ -502,7 +502,7 @@
     "cited_by": [
       "violence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "98e6615c27b3d11115474328f0408fa71ac39dfb55a3cb2b57b9524c40f0cdab",
     "quotes": {
@@ -517,7 +517,7 @@
     "cited_by": [
       "abstract"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "0f2b27daf2e498da2b57e59bbd9caf9904e6bcee49a92d2cb8bb085bbc00d552",
     "quotes": {
@@ -531,7 +531,7 @@
     "cited_by": [
       "abstraction"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "fb66365144df12b45e62dfad64867161768b3cafd9d1acc4411609f1d4d13544",
     "quotes": {
@@ -546,7 +546,7 @@
     "cited_by": [
       "accuracy"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "50a1202036e7f411514e3d9e274ca6599a02a5d9284e6741457bc10eca08f343",
     "quotes": {
@@ -560,9 +560,9 @@
     "cited_by": [
       "aesthetics"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "ff67953f3dbe585348630937f9444335d6873722b53269d76a0f082d7b898b85",
+    "content_sha256": "05f5279abece51b3a5487efbb7cc10bc3a737906a2b8e1d4fc79e1b29073fe1c",
     "quotes": {
       "aesthetics": "present"
     },
@@ -572,9 +572,9 @@
     "cited_by": [
       "agree"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "545f8ef6e7468219ff508fa51fd0674b0ffc27df59765ed5449655d8e941f7fd",
+    "content_sha256": "fe9c6f487b666d8d6a1f18fef56b999bda6bb9845b68ea0a87f74a113c897244",
     "quotes": {
       "agree": "archived"
     },
@@ -586,7 +586,7 @@
     "cited_by": [
       "algorithm"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "1f852f1f2e376400b332f36387030cfb705329672759cdcd68ca356713a68080",
     "quotes": {
@@ -600,7 +600,7 @@
     "cited_by": [
       "analogy"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "43ba6bdf27569332127cec764a785903b90406bfbea52a6e879c0ded1fc71957",
     "quotes": {
@@ -612,7 +612,7 @@
     "cited_by": [
       "animism"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c1dbc3bc9b5afed9d4ca6a1bcdb5d904affdf20927d34d050e90e88d30915c1b",
     "quotes": {
@@ -624,9 +624,9 @@
     "cited_by": [
       "anthropomorphism"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "c20963c56c3783bad7fc9a5e364a4dcd2e54e67ef528ced868d6683f47c7b13d",
+    "content_sha256": "92e68e18a8f06e8d9b6d15a7f8fc0b39d84265f2c82674657a27aa0cc500e595",
     "quotes": {
       "anthropomorphism": "archived"
     },
@@ -638,9 +638,9 @@
     "cited_by": [
       "art"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "251ecdeb581493936640796deea56860e023f912cff18102b93f5231257b795f",
+    "content_sha256": "891c05c6e403737791d171f06cbe1042be54ba0222e8560e924f033330001105",
     "quotes": {
       "art": "archived"
     },
@@ -652,7 +652,7 @@
     "cited_by": [
       "attention-schema"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "1c5e61801cd2b9d7b99b18c8ec764f7dde4e5ef74255bcf701664c5dc9ac02a6",
     "quotes": {
@@ -666,7 +666,7 @@
     "cited_by": [
       "awareness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "4e77399f80d8ce5f24aeb56ce8e06ae85a6a49991d0a48611ee5bb46262d01a9",
     "quotes": {
@@ -680,9 +680,9 @@
     "cited_by": [
       "axiology"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "763cab6118cc55265d458370c8a37a55c3f2489ad289019940643c5ac08d50c3",
+    "content_sha256": "e9265f672d0ad03602a62ee6dfb867b296494fa43e77c1399df231093f572764",
     "quotes": {
       "axiology": "archived"
     },
@@ -694,9 +694,9 @@
     "cited_by": [
       "being"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "53205e4112816ba2eba0b118751a490cf0228fea5aea0c73a120a97afa32291c",
+    "content_sha256": "e5e5644c5d157c85cf0f29254b48f90348c02fd6e20fef0bf09df1fcfe918dbc",
     "quotes": {
       "being": "archived"
     },
@@ -708,7 +708,7 @@
     "cited_by": [
       "belief"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "00c7531d518a0e9d3d3708b0807a0bc3c286ebd6cd4b5ca3f2c410f685a4adad",
     "quotes": {
@@ -722,7 +722,7 @@
     "cited_by": [
       "belief-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "df7107af4f524613df5470ad64be8e1dc764cfbd70a35aa1ec8ece8c5bfdea3c",
     "quotes": {
@@ -734,7 +734,7 @@
     "cited_by": [
       "category-theory"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "db49734038153e09ecacbd0bf58df7995de880bc12deb422129a2099df697c08",
     "quotes": {
@@ -746,7 +746,7 @@
     "cited_by": [
       "coercion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "5c8f949f88ae04472ecdb2dbe80a0494d49359fa912075740613e271d17e8d5c",
     "quotes": {
@@ -760,7 +760,7 @@
     "cited_by": [
       "coercion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "fdd972d08f2bfa802445371f10a9ea6c7f75681fd27bc5d5ab63f71393c1b875",
     "quotes": {
@@ -774,7 +774,7 @@
     "cited_by": [
       "coherence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "8d879b56d0a89eea8a5cdf97c0820dde0362d7e9be13e67e530f6f7390eba7aa",
     "quotes": {
@@ -788,7 +788,7 @@
     "cited_by": [
       "collective"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "7c6c3fdfbe1905682d635c1de7f650ff612a02a3c5b9e3b049905c180cd30b9c",
     "quotes": {
@@ -802,7 +802,7 @@
     "cited_by": [
       "communication"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "8bdf62e41be046a07ca23c030f83bacfa9d6ba0051e86abbf020150b37183504",
     "quotes": {
@@ -816,9 +816,9 @@
     "cited_by": [
       "communication"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "88d5f822e5f8c78e312a3635eaf6fee4e8a8fcc09146d5fed435b92ab881848f",
+    "content_sha256": "9602bffa79054f42d3d927d9bc7328c2e3614e225677f7f09e2748e046e0f7dd",
     "quotes": {
       "communication": "archived"
     },
@@ -830,7 +830,7 @@
     "cited_by": [
       "compassion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "d5632c9dbd0001ca22a6fccee02d12710a0f44eb8a3f6ca15673ca4ba5c3c9bb",
     "quotes": {
@@ -844,9 +844,9 @@
     "cited_by": [
       "concept"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "3c50ccbcea6de2534f28009171d5b166404aff54910cecbbc7186aa4e9ededd0",
+    "content_sha256": "dd1fff0142965336ad7b8a78010d093b9b1df8e94f380eba08e8257344f3efba",
     "quotes": {
       "concept": "archived"
     },
@@ -858,7 +858,7 @@
     "cited_by": [
       "conceptual-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "54f15a19af836c440fafac6183ed88c76958eb8aad0d2ea5c776475d9ea6185a",
     "quotes": {
@@ -872,7 +872,7 @@
     "cited_by": [
       "concrescence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "31a44255cec60a36a505501b55659bfdd7ac19a2f50eb83a8c6515e5d3b2b033",
     "quotes": {
@@ -886,7 +886,7 @@
     "cited_by": [
       "consciousness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c401211d282092c639061498feec1f597935a7f8f454756c8d3ea76a43ad8758",
     "quotes": {
@@ -900,7 +900,7 @@
     "cited_by": [
       "consciousness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "0bb886f98499708d03b31c003fe1fa32c66f8db94413f9498dd6872794b4d1f1",
     "quotes": {
@@ -912,7 +912,7 @@
     "cited_by": [
       "context"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "7c60cd522c4a6ce8d671a87bae9fb0c40eb32f44d3859592bee6b07ee966c1c7",
     "quotes": {
@@ -926,7 +926,7 @@
     "cited_by": [
       "control-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "9c8bed024fc099d818e595638d31729b8953dc50a1b958e1a64ebaf17838d855",
     "quotes": {
@@ -938,9 +938,9 @@
     "cited_by": [
       "create"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "5ecd4c2f4fda2f6b668f0faed3726970e165c41b8cf4cfc74fce0775912e1696",
+    "content_sha256": "c1c460a795f441c9d11e055d6590645fc703e51e7d1dc3220e1b8982436a40f1",
     "quotes": {
       "create": "archived"
     },
@@ -954,7 +954,7 @@
     "cited_by": [
       "create"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "ef53a05fd18e92c9a2828c4b537a2dac059e918c916a3929da5da824bf82e5c3",
     "quotes": {
@@ -968,7 +968,7 @@
     "cited_by": [
       "culture"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "770920fe0d4d38090e912f39aebee2c81b58a7ce5928f38a944e260eae244634",
     "quotes": {
@@ -982,7 +982,7 @@
     "cited_by": [
       "definition"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "1f54ca00f9be6fb91453dcf20d0e975a942de93b84d4e5b7df176196199c629b",
     "quotes": {
@@ -996,7 +996,7 @@
     "cited_by": [
       "disagree"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "b4ae86b167655a207eb2670b95e54214a0909b5d1751717e9706bca223f7d44b",
     "quotes": {
@@ -1010,7 +1010,7 @@
     "cited_by": [
       "domain"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "526f02a4d7964bb28b14d79be543433be0f31e686b1a5c70871de7872587a865",
     "quotes": {
@@ -1024,7 +1024,7 @@
     "cited_by": [
       "emotion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "22ebc053e6632da421003e95cc341c8f27aefa33d8cd83af023cf983e863f31c",
     "quotes": {
@@ -1038,7 +1038,7 @@
     "cited_by": [
       "energy"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "3a686ab23ad6162c3bf0950d0081bb517890414f01570846a02179f448760c82",
     "quotes": {
@@ -1052,7 +1052,7 @@
     "cited_by": [
       "entity"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "34fe5ccadaa5e36f1973cf413791398e7248208824247c1257f8e301642e8dd9",
     "quotes": {
@@ -1066,9 +1066,9 @@
     "cited_by": [
       "environment"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "921bc163dbd43993423dde12b01017004672831da4cd5311c9aa1452fb425ba7",
+    "content_sha256": "f5799e3ad41af7907b8c419036ab10bb01e1005ec72fa2dbfc1cdb257c13de84",
     "quotes": {
       "environment": "archived"
     },
@@ -1080,7 +1080,7 @@
     "cited_by": [
       "epistemology"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "65aeb79e7ea39aca9987d375fc0195f771656b078bf3357ee496e7ec27c2c0a2",
     "quotes": {
@@ -1094,7 +1094,7 @@
     "cited_by": [
       "ethics"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "b18e9e6aab76ddf00f0a01c3a2ca368b2b08fed0f4c407b58b4cae7670e5839a",
     "quotes": {
@@ -1107,7 +1107,7 @@
       "evolution",
       "evolutionary-linguistics"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "df7d02c2dea4050a96c32526433c8099c970ee0ed77eaa9db73084a4220325c2",
     "quotes": {
@@ -1123,9 +1123,9 @@
     "cited_by": [
       "exist"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "3205091710cf62e285486c9529f13caaaf948958d31855c731b7d57c2aad08b8",
+    "content_sha256": "9917b3057102dfafdca559cf4a0bcf45c75e9700a3d14ae95baa1d5053509a6f",
     "quotes": {
       "exist": "present"
     },
@@ -1135,7 +1135,7 @@
     "cited_by": [
       "existence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "1de7defe65c1f968e90f5cf7e8f85043e09cdf0c00f5eeed14d3f0fb33ee1999",
     "quotes": {
@@ -1149,7 +1149,7 @@
     "cited_by": [
       "expanding-consciousness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "e0bf217b734d4d5f9d4e05dfda5856837e6a5867ebdd099e083bc401b0c55fbf",
     "quotes": {
@@ -1163,7 +1163,7 @@
     "cited_by": [
       "explicit-scope"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "f66d4ca3035af88bc76d58591f5ca55ab6c1dd31f9bc7de07ef1c37c7e80ae53",
     "quotes": {
@@ -1177,7 +1177,7 @@
     "cited_by": [
       "faith"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c51fdd0b54ab717f36d1fafa42c0bf3969fb43ac196ce2207f0f5da460540a7c",
     "quotes": {
@@ -1191,9 +1191,9 @@
     "cited_by": [
       "feeling"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "b9d6a2baec0bc7dd512d6eb19c17db96a71fd53a67ff7fbc8b16db74d3bc5541",
+    "content_sha256": "c0560bb3f724c0f68b8cbef3269e906ea99bd9f38f0700cd3364d4f535ad14b7",
     "quotes": {
       "feeling": "archived"
     },
@@ -1205,9 +1205,9 @@
     "cited_by": [
       "focus"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "8ba7e4db4e3d48b176a66f50b62c303b9b0a24098d97869c00f9429ceac98e84",
+    "content_sha256": "894eff6d7a872230d573eebde23b2337673991d6c3773bbcc6a7882fdbfb87eb",
     "quotes": {
       "focus": "moved"
     },
@@ -1219,7 +1219,7 @@
     "cited_by": [
       "fractal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "460c312c71199e189a8e33daad1b50c62d48f50e816a434e939bbfae5acbd118",
     "quotes": {
@@ -1233,9 +1233,9 @@
     "cited_by": [
       "god"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "252cda2b45397d1a64c5b2f7cc7bf83ce88102f40623f0a243bbd1d739eb9d94",
+    "content_sha256": "de6cdb10ba2fca589496b7ee28823dac94a92ccaa0ea5dcef176bb7343b2f010",
     "quotes": {
       "god": "archived"
     },
@@ -1247,7 +1247,7 @@
     "cited_by": [
       "heuristic"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "dc2ac682a30593cf6c76a93aa757980194235ec7732da8a95e4523fe1af7c289",
     "quotes": {
@@ -1261,7 +1261,7 @@
     "cited_by": [
       "history"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "a3fd0a17dcc393d723a2274ea9aef3cea0210c094284f8851d286ef6e6e6f25c",
     "quotes": {
@@ -1276,9 +1276,9 @@
     "cited_by": [
       "human"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "e393bcf2623bc4ab61244f36530c82ff1de2079d5093c55153168cbe7b0c6934",
+    "content_sha256": "a247aac9e64410bf9d28dd6f43cea2ec51ed5efd6b0756453bb744d280de098c",
     "quotes": {
       "human": "archived"
     },
@@ -1291,7 +1291,7 @@
     "cited_by": [
       "illusion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "fd439c3414fa540a98dba7ae7de6299d9933a51e27f2b4fc2cb35fa5cf254bf4",
     "quotes": {
@@ -1305,7 +1305,7 @@
     "cited_by": [
       "implicit-scope"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "bc868c02752899fa87a68b30c2e8d85cd3c8cbb0bab1dc80603b768925a425ef",
     "quotes": {
@@ -1319,9 +1319,9 @@
     "cited_by": [
       "inertia"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "273c8b8e2f54ca06b55267a2a42c8dc6698521a06b0217c84d40620cf50e0b18",
+    "content_sha256": "e3b09a6763cb66f2084bffeb4559b0ad3b485e2d483c029d7238ee9206481294",
     "quotes": {
       "inertia": "archived"
     },
@@ -1333,9 +1333,9 @@
     "cited_by": [
       "information"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "2eff1ae52a879aca969f26d25115183229b13a9f5d6fc836a4aa97341181c455",
+    "content_sha256": "8131b7f673fd3a69fcec60412777f680cd5e7f42143d049dbfb42613e041328c",
     "quotes": {
       "information": "archived"
     },
@@ -1347,7 +1347,7 @@
     "cited_by": [
       "integrity"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "48a76e3378ee1d792a4ce29a825da7938a52c1bad64993db2dda21524156e99b",
     "quotes": {
@@ -1361,7 +1361,7 @@
     "cited_by": [
       "intelligence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "d62b585b3c3b473f0ba98c052c5b1a950574a643ccc81435fe5b576d9d2f81e0",
     "quotes": {
@@ -1376,7 +1376,7 @@
     "cited_by": [
       "judgement"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "1f6d49ed175e9438c4d19236f8b0406ce82906216e5eadee1def6264f42974ed",
     "quotes": {
@@ -1390,7 +1390,7 @@
     "cited_by": [
       "judgement"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "f44bdcff8c85d4e2bab0c15b0b1625e4e31d41984e4763a090fec27207736a6c",
     "quotes": {
@@ -1404,7 +1404,7 @@
     "cited_by": [
       "judicious"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "77a0796c13f32566dc95347eb2247c0044196517d19393b7c1bf46c9ef0c7851",
     "quotes": {
@@ -1416,7 +1416,7 @@
     "cited_by": [
       "language"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c718e6e0ec5b1937b126abb951b559685dabe9ffbb6212d6315dae2c21988536",
     "quotes": {
@@ -1431,7 +1431,7 @@
       "evolutionary-linguistics",
       "linguistics"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "f99090ef96927f79a004078853989c4e4e577a41fac9563097ef5e9285066f6f",
     "quotes": {
@@ -1446,9 +1446,9 @@
     "cited_by": [
       "love"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "c871416b24b99b8c41bac3766d9c45847a18777742e11469ff3f1583787259bc",
+    "content_sha256": "6bccc7f560d83296ae366c2d637209347e8205b845a5d3467542eb728bd88468",
     "quotes": {
       "love": "archived"
     },
@@ -1460,9 +1460,9 @@
     "cited_by": [
       "model"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "0cacca63405c43ec24e00774df6a7eea57906d4b65cb14c04076a9ede2a2de86",
+    "content_sha256": "2c24d62a796117455bc311719f68821287ac583652cd00d03b863e9c083f6174",
     "quotes": {
       "model": "archived"
     },
@@ -1475,7 +1475,7 @@
     "cited_by": [
       "natural-law"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "e939656c590ee82e23eb57a0880be224be5e4b6abc0d4a5c675e8f775b067bd6",
     "quotes": {
@@ -1489,9 +1489,9 @@
     "cited_by": [
       "nature"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "abb0bca49e3537c0b54419a685830d36d21379658bc80f7ded51306c682a61c7",
+    "content_sha256": "b7b873f3a0d2d11a6a8d280ea31b198a88b9ab2e0adbda144d1ee17427870f67",
     "quotes": {
       "nature": "archived"
     },
@@ -1503,7 +1503,7 @@
     "cited_by": [
       "novelty"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "821290c61d0818cfa57df20be6134bf2c222a9f116f9e3b5c3d5ae85b18e32a5",
     "quotes": {
@@ -1515,7 +1515,7 @@
     "cited_by": [
       "novelty"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "ba49d789bdb6221f34f3f171f839a19f78e1d5aa626a250657fefd0b80d270fd",
     "quotes": {
@@ -1529,7 +1529,7 @@
     "cited_by": [
       "ontology"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "2a8d20074151157c7009bde444b4be1ef861ff1eb1e9e3bc108aa5d2e615d2d9",
     "quotes": {
@@ -1543,7 +1543,7 @@
     "cited_by": [
       "paradox"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "5dc3237972140e9031c34b1e57b6fce1a38ddf515f3209b772f6e47118206cf2",
     "quotes": {
@@ -1557,7 +1557,7 @@
     "cited_by": [
       "pattern"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "eee83136635c279ea3ccf290f5e564949f06273b7c17c0ed64855c2d21d1a1be",
     "quotes": {
@@ -1571,7 +1571,7 @@
     "cited_by": [
       "perspective"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "bb203eb3dbe0a4bfb8f2e4c983ae673eb22fa549a5d8cfef0daff0953fc3b093",
     "quotes": {
@@ -1585,7 +1585,7 @@
     "cited_by": [
       "philosophy"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "3416e0ca2bfc951ff3a50aef4cf9bfe5e09441961443e1d65fc131ca53913a4e",
     "quotes": {
@@ -1599,7 +1599,7 @@
     "cited_by": [
       "physical-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "e18fa214eecd2b86236eb5c9f9b4059785da389adbbdd13cc9504ddf3143377a",
     "quotes": {
@@ -1611,7 +1611,7 @@
     "cited_by": [
       "precision"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "23551c3748a7ceb5c88d9784fab12739c1f842e3c7cc704241966286ccf7410c",
     "quotes": {
@@ -1623,7 +1623,7 @@
     "cited_by": [
       "prejudice"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "f04fb86a1454089ce8dcc551cb7b94855c82a0107fb8d295e774bd76f2633964",
     "quotes": {
@@ -1637,7 +1637,7 @@
     "cited_by": [
       "presence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "09d2c166f42165c71db97baa187f9683a0f648c19ecc613d283e474779831e6d",
     "quotes": {
@@ -1651,7 +1651,7 @@
     "cited_by": [
       "reality"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "df3ec8aba016b842383a601c9dc62308824de5208233be5fa45dd20c9e4d46f3",
     "quotes": {
@@ -1665,7 +1665,7 @@
     "cited_by": [
       "redefine"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "f6fc087218f2c8d802fe01dc9f521f827866eda5734833d2a8bcb2f3faacce73",
     "quotes": {
@@ -1679,7 +1679,7 @@
     "cited_by": [
       "redefinition"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "9c0f79c6952593b76bf104d297fdd6ef12bac1a0e2d804425b68419b0d662c8a",
     "quotes": {
@@ -1693,9 +1693,9 @@
     "cited_by": [
       "religion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "2e8e1f13f5cc46b07609cd96f38758b990077664997aa4e844dbc1d19894acfa",
+    "content_sha256": "91b6cf98f924d506369af9758f6b1f6d92f099efaf3037ba72359e40d9c96676",
     "quotes": {
       "religion": "archived"
     },
@@ -1707,7 +1707,7 @@
     "cited_by": [
       "resolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "2bf648b35e415d56c0df7849c6edcdb4210a13ac8627e8e3988e31baeec57fe6",
     "quotes": {
@@ -1722,7 +1722,7 @@
     "cited_by": [
       "respect"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "e5b201a0ff3c859fd0b9e2cd75f4694b2c03b8320d60268746261dd672c685aa",
     "quotes": {
@@ -1736,9 +1736,9 @@
     "cited_by": [
       "attention-schema"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "2b7452e25b7227efc44fa5fc94f2d9c2bac302cb0f8bcd358267d145fbb95639",
+    "content_sha256": "1003d95f8c177318ee397fde4bd74975ba953889b0b2e83c4bd34a187f5598e7",
     "quotes": {
       "attention-schema": "archived"
     },
@@ -1750,9 +1750,9 @@
     "cited_by": [
       "science"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "be580c1ad98760346541a6767110060ef2d08f6b9d3a5d3fb71528c5c45250a6",
+    "content_sha256": "65ca6837049af6c0ae72256c74a6210c9c61a0bc796ced4e7ce653ca2593d922",
     "quotes": {
       "science": "archived"
     },
@@ -1767,7 +1767,7 @@
       "implicit-scope",
       "scope"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "d185ac11414a43d87b68e953d674df28512b3325a26963a27e2f7866b4afffe4",
     "quotes": {
@@ -1783,7 +1783,7 @@
     "cited_by": [
       "sexual-reproduction"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "06d19361af0775500bdc0415c294cb314178449f53c1c85d598897b3ad90b0ba",
     "quotes": {
@@ -1795,7 +1795,7 @@
     "cited_by": [
       "signal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "02f9a1ba254d54a3ac9d566ac6536f6ed5c699db14b8de8de405faf1ffc92589",
     "quotes": {
@@ -1809,9 +1809,9 @@
     "cited_by": [
       "soul"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "ef0d028d6b8d884b9b80e9f4525bba859c105bc23f7e377612571c086452be08",
+    "content_sha256": "340d4bbbf2f5a754416545667e0bf0ff89d80a5466664a0e0c4d2e49b4de84d3",
     "quotes": {
       "soul": "archived"
     },
@@ -1823,7 +1823,7 @@
     "cited_by": [
       "spirit"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "6833fbf17052bd5eaa06aabbb894fd39d63690b395ca926aa52d0cb13a87bb7d",
     "quotes": {
@@ -1837,7 +1837,7 @@
     "cited_by": [
       "spiritual-work"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "29ee31599de58b3715b5aec2a370f4b3f567f4e39fa1a20a75661bb88b8194be",
     "quotes": {
@@ -1851,7 +1851,7 @@
     "cited_by": [
       "spirituality"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "b5dbe52f3659db00a7c5bb46376be5089e90fc3f3c71f94ef5c86ad042df9b71",
     "quotes": {
@@ -1865,9 +1865,9 @@
     "cited_by": [
       "state"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "0854534dd5831f4c75caddd8c9cbd204c82c1b177ed02812e1db095fe0a4bfbc",
+    "content_sha256": "6d3dd0298d33d36d84885d7b5558fcb60553192fd1859e0be3b6867aff364d58",
     "quotes": {
       "state": "archived"
     },
@@ -1879,7 +1879,7 @@
     "cited_by": [
       "story"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "7f8e99f157d22f587fa08a106fa266a287ca330b428f3a1352aa756cf5fee185",
     "quotes": {
@@ -1896,9 +1896,9 @@
       "control-system",
       "system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "c3f885e57cd668d61e7a206f611915f04a3e2e5bf1a9f1f8bec087caf1621bc0",
+    "content_sha256": "47a54825e81f9d73d02e8f0fbc2ee02900c5e94aafa099beb5365c4b0a9d6032",
     "quotes": {
       "conceptual-system": "archived",
       "control-system": "archived",
@@ -1913,7 +1913,7 @@
     "cited_by": [
       "technology"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "54631bff8e6880184bf1e16a2fe748858703458ca99070a63fe58f13203cd8f6",
     "quotes": {
@@ -1927,7 +1927,7 @@
     "cited_by": [
       "tool"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "a1e252a9540c357831d2e3e2f0ca4cc737298ded601475824f39ed4ccaa18426",
     "quotes": {
@@ -1942,7 +1942,7 @@
     "cited_by": [
       "tradition"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c57e565490214f371e6fbd93cd9f68888da5dba7d6262723d5d3784cc13cee0d",
     "quotes": {
@@ -1954,7 +1954,7 @@
     "cited_by": [
       "transcendence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "3ac9a592f3aef3e5dac14bb16f4489f14fb7ff26ee9ab283d3f188a55d124366",
     "quotes": {
@@ -1966,9 +1966,9 @@
     "cited_by": [
       "type"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "0dd2cbcd382e037715bbce3e2a5d11d7bd5fbc59e9159e5dd73cc9c9d2ceb171",
+    "content_sha256": "284e226b20da96e529bbab8e529ccdd631f0e3b4d9f14668fea406094b9b8088",
     "quotes": {
       "type": "archived"
     },
@@ -1981,7 +1981,7 @@
     "cited_by": [
       "unconsciousness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "2dfc0a408ae70640c74708d2c422c34500d148abba7d4db1bcb1a3780b16732f",
     "quotes": {
@@ -1993,7 +1993,7 @@
     "cited_by": [
       "unique"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "19c380e6950b20778964c22c0d2f50a70248ea86dc471e01fd4eb79ac8157455",
     "quotes": {
@@ -2007,7 +2007,7 @@
     "cited_by": [
       "universal-set"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "63ca412da668a88e8851a2f686542cca31676b048f2aff05bc6017e290ea7d74",
     "quotes": {
@@ -2019,7 +2019,7 @@
     "cited_by": [
       "violence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "fef5e8e1fd0035b99bf39b8138368c287111b161e2c61a638f825e135c63777b",
     "quotes": {
@@ -2033,9 +2033,9 @@
     "cited_by": [
       "spiritual-work"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "b54a2a67f889f6a20dfc89a6d2efb21e489bdbd97d81c6e3544170d30fc2622f",
+    "content_sha256": "2a7bc103fa1c6a1d1775bdb997e78bed60f318995ef8dda01deb059c00e9832a",
     "quotes": {
       "spiritual-work": "moved"
     },
@@ -2047,7 +2047,7 @@
     "cited_by": [
       "intelligence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "fc79c04e8d2258b9ae2707130213da7dbf549743d5e4b176dc3f5e487f6de34f",
     "quotes": {
@@ -2073,9 +2073,9 @@
     "cited_by": [
       "implicit-scope"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "c31355486b3d29652af7faf49304ac4c5e63cefaaa896f9764bd9d0b34b527a0",
+    "content_sha256": "21a487361db0469d08a2fe09c08d9e475aa33fba8eb91e601d672f3d6e3b8451",
     "quotes": {
       "implicit-scope": "unchecked"
     },
@@ -2085,9 +2085,9 @@
     "cited_by": [
       "attention-schema"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "eff18aedb10688129fb185a977ccd277b3918968af3ce7ff5c6e07a323a48f47",
+    "content_sha256": "9387d5b5f7424d4f8e3283edbecee977e4cb2f623273345ef355b3200c8a0ae0",
     "quotes": {
       "attention-schema": "unchecked"
     },
@@ -2109,7 +2109,7 @@
     "cited_by": [
       "fractal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "5bf309683989bffe7925f9f8019df2ce63b073c9b5d818e76f8bb5656c5ba931",
     "quotes": {
@@ -2121,7 +2121,7 @@
     "cited_by": [
       "resolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "d5a20620801bb22cf0929aa7ae1921bc958aaa16d46701f3d731564a82e886e2",
     "quotes": {
@@ -2135,7 +2135,7 @@
       "physical-system",
       "scope"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "f7682dc140ccbf35cb5a0a1bec732456d4cfce87e7b90b9ae3008105b50ccf7d",
     "quotes": {
@@ -2150,7 +2150,7 @@
       "entity",
       "information"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "23be734d0e8b8b9ff69d754e0a08e32a5575e16d9668a3d51c989205b78b4b97",
     "quotes": {
@@ -2163,7 +2163,7 @@
     "cited_by": [
       "attention-schema"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "e56dd07194da4f550e4bbed54c2362f51ff14b36137e0e2fbb239e952c0506eb",
     "quotes": {
@@ -2175,7 +2175,7 @@
     "cited_by": [
       "evolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 403,
     "content_sha256": "681454555c954d1a9d6216d4c06a35e685d383e014e5f748031ef58c7d79498a",
     "quotes": {
@@ -2189,7 +2189,7 @@
     "cited_by": [
       "resolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 403,
     "content_sha256": "83c5207706eb25fb0e967cc8d51e0b4a3afef7e5f446eebc6fb5f40568b728a9",
     "quotes": {
@@ -2203,7 +2203,7 @@
     "cited_by": [
       "scope"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 403,
     "content_sha256": "7a1d70a18fb469fbfe114a7f897335834afc8c5329341f1e3b3697b36dfec34e",
     "quotes": {
@@ -2217,7 +2217,7 @@
     "cited_by": [
       "science"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "4603e3653d3f075f8fa248a0e82e47e547d7844864e2802e0efcab7da8946152",
     "quotes": {
@@ -2231,7 +2231,7 @@
     "cited_by": [
       "coherence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 403,
     "content_sha256": "c1c549fa3cc464f09abd1e027998c2c1838685354bb0d4b9cb223c36a4af2aa1",
     "quotes": {
@@ -2245,9 +2245,9 @@
     "cited_by": [
       "god"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "e63cd50d26c5cc8c7e7b6e5629d3d3276c92c63020ad6bdaf6d4cbc382585f6b",
+    "content_sha256": "9b84265ad1f66f5975b7b398794687095855392b7c0c9e0eb827281d12d878f7",
     "quotes": {
       "god": "unchecked"
     },
@@ -2257,7 +2257,7 @@
     "cited_by": [
       "attention-schema"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 403,
     "content_sha256": null,
     "quotes": {
@@ -2271,8 +2271,8 @@
     "cited_by": [
       "algorithm"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
-    "status": 502,
+    "fetched_at": "2026-11-23T17:50:08Z",
+    "status": 200,
     "content_sha256": "80e6aa488e7c9712130f36d00467ae4810883a41c855a60c721ff5792ffc2150",
     "quotes": {
       "algorithm": "unchecked"
@@ -2287,7 +2287,7 @@
       "abstract-system",
       "conceptual-existence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "602e7dfcd3a398064d32cefd2c7c2b6e55939a06e63cc9198226c400f8ad76f5",
     "quotes": {
@@ -2304,9 +2304,9 @@
     "cited_by": [
       "abstraction"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "5b1de36eee709c945e8749188a5aac94fe4a6327ce75683635cb97cf4b056682",
+    "content_sha256": "59058e3d8fe0d975eb2b623be5925367bb96a7b9322cb82ecafc09bad82983e7",
     "quotes": {
       "abstraction": "archived"
     },
@@ -2320,9 +2320,9 @@
       "accuracy",
       "precision"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "eb1460ee3a6dfb1ce93b5f9d9a2478c96b807226a67505af424122d01458006c",
+    "content_sha256": "015ad678bb0d3375b96e60f2a8e7d4c7823a5d892f4cf0449e4964cb60dc8471",
     "quotes": {
       "accuracy": "archived",
       "precision": "present"
@@ -2335,7 +2335,7 @@
     "cited_by": [
       "analogy"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "a6064a9b8f143e314232efccc4a730c6ba9168184c74dc49abc4ab60371df74a",
     "quotes": {
@@ -2349,9 +2349,9 @@
     "cited_by": [
       "anthropomorphism"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "c4ac62a780c34b995ec2e99d46beb654838915e3c7541daeff1f8da5c9b9d90f",
+    "content_sha256": "ba261a99dfefeacd87e1b296ea7752145770a07507e57f41481a8070e2298bef",
     "quotes": {
       "anthropomorphism": "archived"
     },
@@ -2363,9 +2363,9 @@
     "cited_by": [
       "art"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "84861e5ed8ba9ae7e445a03fa5acac1769fcf4279c1816bd3452fcf1b85da828",
+    "content_sha256": "27e9247499ca546c383ee40ce68452771804992b2ef9fcce8274e0d189b790f8",
     "quotes": {
       "art": "archived"
     },
@@ -2377,7 +2377,7 @@
     "cited_by": [
       "awareness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "e32eebfeec1a7c9234ac88bc17b67bbb6927932f0e61a06468663c88462f65da",
     "quotes": {
@@ -2392,9 +2392,9 @@
       "being",
       "entity"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "5221f6da990daed27289dbe6ec575398f4969edd609d1ed9a448330eefc26017",
+    "content_sha256": "fec61f7c4ae3049484f28a826ded6f254cf7d9505333c5323ab56d9114e0cb55",
     "quotes": {
       "being": "archived",
       "entity": "unchecked"
@@ -2407,7 +2407,7 @@
     "cited_by": [
       "signal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "ffd418f23b50e95dc2fa7dcc3194f1c00fe3da787be1461aa7b96fac513bd54a",
     "quotes": {
@@ -2421,7 +2421,7 @@
     "cited_by": [
       "coherence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "1024dadd31728edab376312a30c304b5a438f1224cea4542d6eca4114fbe6638",
     "quotes": {
@@ -2433,7 +2433,7 @@
     "cited_by": [
       "coherence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "b968b8a9c8d1a8a5d587a06be21e5442c5d6303943c5b3f7bb6dbe03936442ff",
     "quotes": {
@@ -2447,9 +2447,9 @@
     "cited_by": [
       "collective"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "fa8c7cb58922ce4e5fa9305b55d1f6fc8c580f44eaa7df2d7817c450017ba367",
+    "content_sha256": "153c248212cfaa444b54c6b0d7a0f19e135423845681b5a580327b501299bbc4",
     "quotes": {
       "collective": "present"
     },
@@ -2459,9 +2459,9 @@
     "cited_by": [
       "concept"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "e454bddcb40329498c1734182e0b0390eedb2718c1d9e9308fb2a6a676a6e197",
+    "content_sha256": "747c01b70d197e321020188160cb5d26c27f31a17deeef6c26039b9e339a4992",
     "quotes": {
       "concept": "unchecked"
     },
@@ -2471,9 +2471,9 @@
     "cited_by": [
       "model"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "a471bc0ab3a6523b842b7b80dc0eb748e16d1ac033077d0866b7015380f8f28f",
+    "content_sha256": "b16d7bdb5d862d5518c9aa1975a8e24724c34cbe78980a4a1b5f4204e57fb49a",
     "quotes": {
       "model": "archived"
     },
@@ -2486,7 +2486,7 @@
       "consciousness",
       "unconsciousness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "966dd13bbdc7f28f1346b2a52ff42286f10bc1bc116df801494d5e2f4495cab7",
     "quotes": {
@@ -2501,7 +2501,7 @@
     "cited_by": [
       "context"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "bbcdd3df43b9d8bee82ba8356586e8bb61036dce38d4e61813caa27d2eab80ba",
     "quotes": {
@@ -2515,9 +2515,9 @@
     "cited_by": [
       "context"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "b57fd05578018ad461f864007144e5d3acfdb71b5146a166de17e6fdc6f8c811",
+    "content_sha256": "fd3e0766f1d1a6968192322d2d92766b67dcc8dd64c78eddafa2378324903626",
     "quotes": {
       "context": "archived"
     },
@@ -2529,7 +2529,7 @@
     "cited_by": [
       "contextual-systems"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "3ecd2a82b275382915f262fc7a7611300cdeef4d8787d65ed724d6861d197142",
     "quotes": {
@@ -2543,7 +2543,7 @@
     "cited_by": [
       "control-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "1fac13927a70525a4ea111cbff64ab9a47939f44994902d1f194ca51e395879d",
     "quotes": {
@@ -2557,7 +2557,7 @@
     "cited_by": [
       "control-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "b06787d7573ec1803e1c9855cdb2590e8e0b6649d951df9fd9d654bf3139f867",
     "quotes": {
@@ -2571,7 +2571,7 @@
     "cited_by": [
       "culture"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "71fe79a8192a700f9a09a32385f8ce6f059cdbc139a5df9c8e7967368ca46715",
     "quotes": {
@@ -2585,9 +2585,9 @@
     "cited_by": [
       "domain"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "c48a6933850abca8a158b13a6c0776b582549a596adef273348798d9efb89413",
+    "content_sha256": "3d629da18d3ce838fef2d25b2f36d45c289f98ce44c85ea1572ec7044aac2cc2",
     "quotes": {
       "domain": "unchecked"
     },
@@ -2597,9 +2597,9 @@
     "cited_by": [
       "domain"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "81273e76d0253aaa734e26a88c5b91a8dde79238ef1209715b9e8784b67dc406",
+    "content_sha256": "57692e21a5724e5c5092bd05c8cd6c71992eefac096be083bc12ac04ac2d15b3",
     "quotes": {
       "domain": "archived"
     },
@@ -2611,9 +2611,9 @@
     "cited_by": [
       "domain"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "3b25102cb923a09064f2b45fe0ed0d9aae57b0e7c2577cc587cbb5bddcb507e8",
+    "content_sha256": "f9e5a1b985a8a467631c465a5a85eb6d067a14de03dd676253fab6436791d423",
     "quotes": {
       "domain": "archived"
     },
@@ -2625,7 +2625,7 @@
     "cited_by": [
       "domain"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "77aa5d9445d0a62eb54381886fbdd360ccf4ae95e42d998161b3f78fe19b0c01",
     "quotes": {
@@ -2639,7 +2639,7 @@
     "cited_by": [
       "domain"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "fd8ca50d69f40c5d7050d56d2a83a689a298a27493da38150202fc8d21a471f1",
     "quotes": {
@@ -2651,9 +2651,9 @@
     "cited_by": [
       "ecosystem"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "ca62f2d702bdf7f9005787b4d12369f5be3b8e5dd365f0e96f8a3e5596f208d9",
+    "content_sha256": "c1b82dce75c11ed1a3ce3ecb87fa50dfdcaa03877093ebfbd9ab258af6a58b9d",
     "quotes": {
       "ecosystem": "archived"
     },
@@ -2665,9 +2665,9 @@
     "cited_by": [
       "emotion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "983fb8d29e5166ee8d3487c18ef02f55b208a84eafb0281e7c9393f3455c49f4",
+    "content_sha256": "9dd26af43030fe2a72746347c5833fd305cb21f87ff87e94f78e26b3876354ff",
     "quotes": {
       "emotion": "present"
     },
@@ -2677,7 +2677,7 @@
     "cited_by": [
       "energy"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "2351124ce57941953a54da124e4db4858b323e4ebcbb4d9b5925fdf277c58de7",
     "quotes": {
@@ -2689,9 +2689,9 @@
     "cited_by": [
       "entity"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "3501e844f1a3b90a1c29e108fcbcf0aad39a5458ead3187699c1d1a0f94478e8",
+    "content_sha256": "44f6f46f1407aa3af209dc0b8c8e2871d6260338417a5d8beade95877dd9b87e",
     "quotes": {
       "entity": "archived"
     },
@@ -2703,7 +2703,7 @@
     "cited_by": [
       "evolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "6a5a6bde0ee984757b63202d2525d4401ecb18c65588c12286fcb1c92ba8d3ba",
     "quotes": {
@@ -2715,7 +2715,7 @@
     "cited_by": [
       "evolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "7c317590f4863c69a5db0f7078406265cb782fc80949505ea430a9069960bd21",
     "quotes": {
@@ -2729,9 +2729,9 @@
     "cited_by": [
       "evolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "e0c5ddf78bb85dc6234075380a9986913bb0dce5600633122376e4d62c1e2192",
+    "content_sha256": "b237b890a992e1da8411456266aacdb0fe88c8029609241916c01e9486ebd0b7",
     "quotes": {
       "evolution": "unchecked"
     },
@@ -2741,9 +2741,9 @@
     "cited_by": [
       "existence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "993542426b154616eda71a0244b5758ee47d23245602f3457a33d83686439578",
+    "content_sha256": "30c90c6c4ecf7dc260ad8647b14f4d6ba96dad6f777f48687a149fab4977d29f",
     "quotes": {
       "existence": "archived"
     },
@@ -2755,7 +2755,7 @@
     "cited_by": [
       "focus"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "de809a05be070a44ceb4d9fcc298a072b6f57a094d480af2a91778e9074b82d9",
     "quotes": {
@@ -2767,7 +2767,7 @@
     "cited_by": [
       "abstract-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "dd757e98956db889e21eed9d49a22e1e3589d6bdd654f7fc3219c42f446ca8bf",
     "quotes": {
@@ -2781,7 +2781,7 @@
     "cited_by": [
       "fractal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "d0dfc1f4253bc523c90a2a931efce39e994bf7cb2fe1a576f68b7ef7b540c865",
     "quotes": {
@@ -2793,9 +2793,9 @@
     "cited_by": [
       "god"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "eb075c5c6fd1dd1921ae3405515cebc4f089582022bfb91891581b3945498214",
+    "content_sha256": "e6b9f0898b0973a7a9f10e6dce50d3fbabbf9200c1635108f9342198d2cb9272",
     "quotes": {
       "god": "unchecked"
     },
@@ -2805,7 +2805,7 @@
     "cited_by": [
       "history"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "334cd20e4a4633797c87c20f550cad57ef74d3f30403c1378aada15150e2936c",
     "quotes": {
@@ -2819,7 +2819,7 @@
     "cited_by": [
       "heuristic"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "edba3a1903b34dbd4df8e89ac80f159d145655054044d7ce6e95ad89ae88068a",
     "quotes": {
@@ -2833,7 +2833,7 @@
     "cited_by": [
       "expanding-consciousness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "e5e711e40d066327260a55473f0bf17c2dba203c8d51793df0e3580f2629d154",
     "quotes": {
@@ -2847,9 +2847,9 @@
     "cited_by": [
       "history"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "1efe006249e9d50dbc5136ee2d245f1a1ba6bedac6c999c84a832299f0763b3a",
+    "content_sha256": "0174cc999f1c28e25a12a9455ae373d5eeca430eacad1aa0f72bc91b4c0e22df",
     "quotes": {
       "history": "archived"
     },
@@ -2861,9 +2861,9 @@
     "cited_by": [
       "human"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "5f12cd01e49f7a16a3529f1497f977b5cc2b0472b50361b0c8a7c7c434efb533",
+    "content_sha256": "88392a544c06aaf6b5958631466761677a63b29e3a7a526518a72b2c06143ce4",
     "quotes": {
       "human": "archived"
     },
@@ -2875,9 +2875,9 @@
     "cited_by": [
       "illusion"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "76edf2a258725c29476ef4021ea9b6f78b5e3bb11e0c9761d98518d592acf44f",
+    "content_sha256": "a6b96c9042f55db5ab22d384f973f668e517a76d6eb23a26f86795912bb1d78a",
     "quotes": {
       "illusion": "archived"
     },
@@ -2889,7 +2889,7 @@
     "cited_by": [
       "resolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "24645c375a6992bc0f42f1fb2fb2bba7e0c6987ac6c5ab3d88b9407feef8107b",
     "quotes": {
@@ -2905,9 +2905,9 @@
       "entity",
       "information"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "82516280d72de981f3680a924504de4d7fc389264811572cd0894dbbe98a44a7",
+    "content_sha256": "b52109c2fa98bed3fe1c11f125dfe2e43de8a94e3cbabd53c76d5b9d553e0f44",
     "quotes": {
       "communication": "archived",
       "entity": "unchecked",
@@ -2921,7 +2921,7 @@
     "cited_by": [
       "intelligence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "d7791cf7fe36b40caa70fcbe81338504036fe0bfd386988a87472d2da05cb4d4",
     "quotes": {
@@ -2935,7 +2935,7 @@
     "cited_by": [
       "evolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "74d890572bc3f669374883adca6b705dec2825d01bec4be68bb7dd2874dcba61",
     "quotes": {
@@ -2947,9 +2947,9 @@
     "cited_by": [
       "language"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "384ef275bff7a777e9358b528703a3519c8a14daeec1b81a47e02022f3e7778a",
+    "content_sha256": "c425b0e50f14e19b815ebe0a0854588e973c01f39d6a75d6988279b6bb6ea3e2",
     "quotes": {
       "language": "archived"
     },
@@ -2962,7 +2962,7 @@
     "cited_by": [
       "expanding-consciousness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "96662284b08cd098a6a8afa4e93f6ddb81ff6bcfc2550740876babbe3fb66ccf",
     "quotes": {
@@ -2976,9 +2976,9 @@
     "cited_by": [
       "linguistics"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "62fc241e466cc996a513e82a9b8cc16f6e0d0fb0b453cf1e688879a7f0624924",
+    "content_sha256": "71cfcd514957bcf538d090d7b890f406d0fa443add7d0a1211d5fd808187de0f",
     "quotes": {
       "linguistics": "archived"
     },
@@ -2990,7 +2990,7 @@
     "cited_by": [
       "love"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "05b46a01a179e7dacb5c8a0e21ff7bbbe2b780305dd0a07c5e6171ffb0786fec",
     "quotes": {
@@ -3004,7 +3004,7 @@
     "cited_by": [
       "attention-schema"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "b8f88f8a73c5e9f3d7976d2f5cd2d8afe8d0354eb82ef0ebeb09f16b683dcc94",
     "quotes": {
@@ -3016,7 +3016,7 @@
     "cited_by": [
       "context"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "b8051bf7f47f6e0039de1bb5f2ca51a13a706c5034ba6dd7faf9a614cdcdc273",
     "quotes": {
@@ -3030,7 +3030,7 @@
     "cited_by": [
       "physical-existence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "a0ff801f5ad79a62dd63939749284b7e3bfef072d54f553ef327c47b7810914f",
     "quotes": {
@@ -3042,9 +3042,9 @@
     "cited_by": [
       "noumena"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "cbcd8a6d0c686d9d61975a0d3a1fe33a3c996bd95372b2e23735116ec2d3ccb3",
+    "content_sha256": "3aa15299bd136d9555063b6b7d903219617f83837f591bb242c7d1805cb05641",
     "quotes": {
       "noumena": "present"
     },
@@ -3054,7 +3054,7 @@
     "cited_by": [
       "novelty"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "28c360b5e7ee9638a9c0f44b7ebe9d64ea66e8ef2a0a963b0b984dd152857a88",
     "quotes": {
@@ -3066,9 +3066,9 @@
     "cited_by": [
       "paradox"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "8452b0deb8e7e9a198622b1866ef681bb9104fb722bb7653652db739ee3cf241",
+    "content_sha256": "7fa3848fddd38db737a475ba4575cc758d078f2f90bb395238a5bd6beb3a5522",
     "quotes": {
       "paradox": "archived"
     },
@@ -3080,7 +3080,7 @@
     "cited_by": [
       "pattern"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "5ab9f15534e3f1b2f959a46227efc182e13dcce27497793a6d9716c5f45c092c",
     "quotes": {
@@ -3095,7 +3095,7 @@
     "cited_by": [
       "perspective"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "5f24c39bb56865f6613fb2fc7df1a39b43d4ccfd38377309235110d44452a01a",
     "quotes": {
@@ -3109,7 +3109,7 @@
     "cited_by": [
       "phenomena"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "0e1c66e9cc73676929e9aa65eca99f637775477d539848e42b51e88e8fc564bd",
     "quotes": {
@@ -3121,9 +3121,9 @@
     "cited_by": [
       "philosophy"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "7b5f36060675bfbfaef7843fad6a712cd7bd159dd67fb86dbea5e7833434b904",
+    "content_sha256": "414aed8b0f0355822f4e559acbb974ff421762463f0bf513a2323519782061e7",
     "quotes": {
       "philosophy": "archived"
     },
@@ -3135,7 +3135,7 @@
     "cited_by": [
       "physical-existence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c6c86c183829b634f185137363b7d114d17777b06121d6f9368c027eddacf858",
     "quotes": {
@@ -3149,9 +3149,9 @@
     "cited_by": [
       "conceptual-existence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "bff403c4f0c2c0875f24a41e039f48e559e8222f207ac44dba123acb6858509a",
+    "content_sha256": "ed01eeece63301dda9529a6fa712567219e07b720f467affda4643eb17441f3e",
     "quotes": {
       "conceptual-existence": "archived"
     },
@@ -3163,7 +3163,7 @@
     "cited_by": [
       "pneuma"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "345b56ac8d010869ae50a0cf04dd102d6e96c22632d9c01161fe4d937856d1be",
     "quotes": {
@@ -3175,9 +3175,9 @@
     "cited_by": [
       "project"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "40b86072e9b43dad0bca49d41aefae89f6bc2f0946b284237b45bcdb51f02faa",
+    "content_sha256": "e0f6c65d0b0e3d1c67b521c3a6c341b73debb643fc6d1c216c2e991684849797",
     "quotes": {
       "project": "present"
     },
@@ -3187,9 +3187,9 @@
     "cited_by": [
       "qualitative"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "27f8dd2a31bb46bb9c45f5e4c9b3a40d131f7de9857986d8d32ff711395a0787",
+    "content_sha256": "b5e6293c1291c83c189621dd476e0c677ef4ed246025430985a212eee32c039f",
     "quotes": {
       "qualitative": "present"
     },
@@ -3199,9 +3199,9 @@
     "cited_by": [
       "quantitative"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "683bd8abf64c4533389451a944d5901de054addac3c4dc02ef4fb8966aefa6d2",
+    "content_sha256": "9648cc0af7700775a9c19b8400db2ce856fdf4531ddbba8d2a96f2a6fa802bf9",
     "quotes": {
       "quantitative": "present"
     },
@@ -3211,9 +3211,9 @@
     "cited_by": [
       "reality"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "ea7d51ae43789d135567a6da94eb0da9547feb782cbff2e6c79c36e65b1b871e",
+    "content_sha256": "ef1500901b452dab84b791de6063f12d27b7decae6383e5167a21bb5d4518033",
     "quotes": {
       "reality": "archived"
     },
@@ -3225,7 +3225,7 @@
     "cited_by": [
       "science"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "cc7b130de8e1634829d192f45053a9be0aaddebc1e70f2c537def55baa6596cd",
     "quotes": {
@@ -3239,9 +3239,9 @@
     "cited_by": [
       "signal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "e19d9473e29a1e3af843a8503d91c9de30e863c388878702d7bb4ac7d94a6f64",
+    "content_sha256": "28993abc15db8faae7db29c0f25eb94f412b78a81971732107ffc793b6bb276e",
     "quotes": {
       "signal": "archived"
     },
@@ -3253,7 +3253,7 @@
     "cited_by": [
       "signal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "a9e831bcd5e96eefea2ed477648c0f8547134e7da4ece1a882f0e2c44441ae91",
     "quotes": {
@@ -3265,7 +3265,7 @@
     "cited_by": [
       "signal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "e20fc1dceae023a059e5edea3113b79df1948b1b07cc61d326499f06baf20959",
     "quotes": {
@@ -3280,9 +3280,9 @@
       "entity",
       "soul"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "274561cf7f0c6014f83d716206254ffe757c713afe0b22cb536974cbaf2d8fce",
+    "content_sha256": "97b09968a411e4ecd3aa27640fd16270c659a7050fb33b8644d21aa3c7d14e96",
     "quotes": {
       "entity": "unchecked",
       "soul": "archived"
@@ -3295,7 +3295,7 @@
     "cited_by": [
       "spirit"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "0311fe2f7d6aac4db58aedaf108d68eca5de5364342cffd0945c14a0015ed292",
     "quotes": {
@@ -3309,7 +3309,7 @@
     "cited_by": [
       "evolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "4ad4d3a8668855e8b48ecd54daa62b63dab0055db3c6d31aab1bfd38f4bf21f9",
     "quotes": {
@@ -3321,9 +3321,9 @@
     "cited_by": [
       "spirituality"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "ac8f141fef81c4edf9afd2bb81f72aff935385892f9c581114702437cda74ba5",
+    "content_sha256": "a6cb138b84e5a8c686c968a594bc840a9b4c7b2903feb2ccb5e9c87ae93bb008",
     "quotes": {
       "spirituality": "moved"
     },
@@ -3333,7 +3333,7 @@
     "cited_by": [
       "state"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "59305a1e6e742cd4ce40f3e6c123cc512a29d0ef5bd9c09e8d23dcdc1539bf95",
     "quotes": {
@@ -3348,9 +3348,9 @@
     "cited_by": [
       "story"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "e0e48e3956944f7abf66b6ccb883dee9d0de583238d0b06a8129cc73edf2a6a2",
+    "content_sha256": "ba8bc4538534579d30260672dacf0fa35d5fae492d220f361c01ea7875d8e2a4",
     "quotes": {
       "story": "archived"
     },
@@ -3366,7 +3366,7 @@
       "entity",
       "system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "752f07568ac054fa719500d22939989ef4b642505b12b7caeadab49e9b661f57",
     "quotes": {
@@ -3382,7 +3382,7 @@
     "cited_by": [
       "evolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "6c7696c4357594b79ea533e0f014fd44b18de96069ea0f7a29a2077bcdb8ee01",
     "quotes": {
@@ -3394,9 +3394,9 @@
     "cited_by": [
       "technology"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "53839848fc7632afba28cbb1a20c409abeac1b327652c45c736ce396fb19ec5c",
+    "content_sha256": "e803928b1186e9ab26cbcbc89720fb0d63b315e54c217545abe462a71c0c84d1",
     "quotes": {
       "technology": "archived"
     },
@@ -3408,9 +3408,9 @@
     "cited_by": [
       "art"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "a7e6417695431169eedcbddcd976f4478a70961cb46f63a4f3d26d7e295ab0bf",
+    "content_sha256": "d2b07aa3f3cd032040026cb853a753e50120b809de1861bf06cfca23f5ff1506",
     "quotes": {
       "art": "archived"
     },
@@ -3422,7 +3422,7 @@
     "cited_by": [
       "evolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "a5236b2186aeb93b226c23ba765e4a17da6e5c261c66f082ecd8e02fceb21363",
     "quotes": {
@@ -3434,9 +3434,9 @@
     "cited_by": [
       "tool"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "5fae63d2a22e3f7a5e645296f9ccd57e5e9057646ae0df78b7dfd83a4c724232",
+    "content_sha256": "8da633f486773598b387d805088281809e873d7f7f681c4b5f5acd6fd97a82bf",
     "quotes": {
       "tool": "unchecked"
     },
@@ -3446,7 +3446,7 @@
     "cited_by": [
       "tradition"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c2523873a710c4a34b0f535b99b41c42888e655446c12644efa26f85384f88d2",
     "quotes": {
@@ -3460,9 +3460,9 @@
     "cited_by": [
       "transcendence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "ebecfa786c982d80d34ad2d5fcaff2a654d47d188c7e972475e3f4d1203e9689",
+    "content_sha256": "210be7d59c9b5532152f491ae4883966b66574f9b9a3b16e1d503f333c58d5b7",
     "quotes": {
       "transcendence": "present"
     },
@@ -3472,9 +3472,9 @@
     "cited_by": [
       "type"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "5d619476db2b925e90cc4bd5bca01438da9de50e17674faa0ee7f445825499aa",
+    "content_sha256": "56b17a065e8188eef5e5aba99426bf3924dfb2014f19524f7ff99991573b5414",
     "quotes": {
       "type": "present"
     },
@@ -3484,7 +3484,7 @@
     "cited_by": [
       "technology"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "20876ede0dd7179f4aa7522e712da5b00891b875b7452891cfc9100d972358c3",
     "quotes": {
@@ -3496,7 +3496,7 @@
     "cited_by": [
       "evolution"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "b9e76713de22c2524c4cbf51c8ea6c1b2f55e273c6dc2857de2c2d98fcc4bb7d",
     "quotes": {
@@ -3508,7 +3508,7 @@
     "cited_by": [
       "signal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "f01c36455079f4c0a306f2f97eb280d24a7f2a0f873228ee7c8b41ba7c12f00f",
     "quotes": {
@@ -3523,7 +3523,7 @@
     "cited_by": [
       "abstract-system"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "0f2b27daf2e498da2b57e59bbd9caf9904e6bcee49a92d2cb8bb085bbc00d552",
     "quotes": {
@@ -3535,7 +3535,7 @@
     "cited_by": [
       "conceptual-existence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "54f15a19af836c440fafac6183ed88c76958eb8aad0d2ea5c776475d9ea6185a",
     "quotes": {
@@ -3547,7 +3547,7 @@
     "cited_by": [
       "contextual-systems"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "706e81e83433a9c6b2b30310d630248bb0a1debc1712a1cc0b6f172f51c3448a",
     "quotes": {
@@ -3559,7 +3559,7 @@
     "cited_by": [
       "ecosystem"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "daadf1a2a029dad589f48e8d7323fc94a6c7800df4dc8fe62bde6414a53821a8",
     "quotes": {
@@ -3574,7 +3574,7 @@
       "conceptual-existence",
       "physical-existence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "1de7defe65c1f968e90f5cf7e8f85043e09cdf0c00f5eeed14d3f0fb33ee1999",
     "quotes": {
@@ -3587,7 +3587,7 @@
     "cited_by": [
       "noumena"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "3ba2195454f5789e458dfdb29ec26a055d5d56340f9712cd1d4aa2f78c5cfc2f",
     "quotes": {
@@ -3599,9 +3599,9 @@
     "cited_by": [
       "phenomena"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "d4e6537f266c5ad62c2307eccea6c5f8539dfaedec2fce176729f6d46287fc34",
+    "content_sha256": "458873b5efcfb0b917bf0afbdcc61d73022320f81b1841ec3b96b1e880d104d3",
     "quotes": {
       "phenomena": "present"
     },
@@ -3611,7 +3611,7 @@
     "cited_by": [
       "physical-existence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "dbb0b27186b2039ad3b7cdf0585f8094bef0b378ce0e638de88e181748254acd",
     "quotes": {
@@ -3623,7 +3623,7 @@
     "cited_by": [
       "pneuma"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "343ab3a8c000044d5eb5d17c36a3c5c84b6cb94b9bca51f51708b0aac0b2248c",
     "quotes": {
@@ -3635,7 +3635,7 @@
     "cited_by": [
       "project"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "1606a3c323af20452c03ef00435b8a5ddf11847aa1a03486e30ba98d2e921bae",
     "quotes": {
@@ -3647,7 +3647,7 @@
     "cited_by": [
       "qualitative"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "4b2fa0042504695d4454e39fd2f2e5ef3ee79ec3ee38e4618cc08f1c03053805",
     "quotes": {
@@ -3659,11 +3659,11 @@
     "cited_by": [
       "quantitative"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
-    "content_sha256": "494e24bfbc73b5e27e94507bfa389e7441d4b12523e84ed12aad4e3fe4026918",
+    "content_sha256": "971f30a482185b2b9cb0dc8787d34f532bad8b6c61bb1bfc90a872fdf0ef9a9b",
     "quotes": {
-      "quantitative": "present"
+      "quantitative": "moved"
     },
     "archives": []
   },
@@ -3671,7 +3671,7 @@
     "cited_by": [
       "evolutionary-linguistics"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "9e9532e3e7b9725667e715642c2ca508bfcf96d59f3b6dd911af1e1a0768e531",
     "quotes": {
@@ -3683,7 +3683,7 @@
     "cited_by": [
       "category-theory"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "7272ec766cb4b48097d286c519458c041ae89bfba2d6bba5eeb7c938fc1c2d27",
     "quotes": {
@@ -3695,8 +3695,8 @@
     "cited_by": [
       "implicit-scope"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
-    "status": 200,
+    "fetched_at": "2026-11-23T17:50:08Z",
+    "status": 429,
     "content_sha256": "7cb176ce94e20b3a2ef76a079cd5d4bca35c750d35d21900b9658f9dc38a7670",
     "quotes": {
       "implicit-scope": "unchecked"
@@ -3707,7 +3707,7 @@
     "cited_by": [
       "category-theory"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "10a76eebe08be6ccf2c1dc42d30a6e13f167ab26ae094137dbaaf04d98a64101",
     "quotes": {
@@ -3719,7 +3719,7 @@
     "cited_by": [
       "abstraction"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "c672e6464b898482febed38c70f4d713144378f9effcf49b5acd2a5b5239c7d4",
     "quotes": {
@@ -3731,7 +3731,7 @@
     "cited_by": [
       "noumena"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 403,
     "content_sha256": "d0b40e2fe1d2e1529da5642e8ecbd2a16c0449b581c5ac639836df5c4c81118c",
     "quotes": {
@@ -3745,7 +3745,7 @@
     "cited_by": [
       "phenomena"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 403,
     "content_sha256": "52188b5daae79c1adc87d84f7f0c38c829471458756896527acca83ffed109a4",
     "quotes": {
@@ -3759,7 +3759,7 @@
     "cited_by": [
       "pneuma"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 403,
     "content_sha256": "3b7c2bd9201cda23c71ab5464f2be21fae059b70a26feeb629864a57c287b00e",
     "quotes": {
@@ -3773,7 +3773,7 @@
     "cited_by": [
       "project"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 403,
     "content_sha256": "efa41e5a1f0f5e8cce8a849177f8066ab2cc59abb66d0c8f4d612075a4c74049",
     "quotes": {
@@ -3787,7 +3787,7 @@
     "cited_by": [
       "fractal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "67bae9f9d8773c01a784951f055cbb75afe254b32a9c338a13fdaad19450e0e0",
     "quotes": {
@@ -3799,7 +3799,7 @@
     "cited_by": [
       "fractal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "67bae9f9d8773c01a784951f055cbb75afe254b32a9c338a13fdaad19450e0e0",
     "quotes": {
@@ -3811,7 +3811,7 @@
     "cited_by": [
       "fractal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "aed82b90181d9f00d8cb4b674486f89a148a83f36e31b893b28e71b6f71dc0bf",
     "quotes": {
@@ -3823,7 +3823,7 @@
     "cited_by": [
       "fractal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "aed82b90181d9f00d8cb4b674486f89a148a83f36e31b893b28e71b6f71dc0bf",
     "quotes": {
@@ -3835,7 +3835,7 @@
     "cited_by": [
       "fractal"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "aed82b90181d9f00d8cb4b674486f89a148a83f36e31b893b28e71b6f71dc0bf",
     "quotes": {
@@ -3847,7 +3847,7 @@
     "cited_by": [
       "this-philosophy"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "aed82b90181d9f00d8cb4b674486f89a148a83f36e31b893b28e71b6f71dc0bf",
     "quotes": {
@@ -3859,7 +3859,7 @@
     "cited_by": [
       "concrescence"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "aed82b90181d9f00d8cb4b674486f89a148a83f36e31b893b28e71b6f71dc0bf",
     "quotes": {
@@ -3871,7 +3871,7 @@
     "cited_by": [
       "abstraction"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "aed82b90181d9f00d8cb4b674486f89a148a83f36e31b893b28e71b6f71dc0bf",
     "quotes": {
@@ -3883,7 +3883,7 @@
     "cited_by": [
       "category-theory"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "aed82b90181d9f00d8cb4b674486f89a148a83f36e31b893b28e71b6f71dc0bf",
     "quotes": {
@@ -3895,7 +3895,7 @@
     "cited_by": [
       "consciousness"
     ],
-    "fetched_at": "2026-11-16T15:26:54Z",
+    "fetched_at": "2026-11-23T17:50:08Z",
     "status": 200,
     "content_sha256": "aed82b90181d9f00d8cb4b674486f89a148a83f36e31b893b28e71b6f71dc0bf",
     "quotes": {

@@ -288,15 +288,6 @@
     },
     {
       "class": "sources",
-      "check": "dead_link",
-      "severity": "error",
-      "term": "algorithm",
-      "message": "source http://xlinux.nist.gov/dads/ returned HTTP 502",
-      "fix": "replace the link with the archived copy http://web.archive.org/web/20261114045334/https://xlinux.nist.gov/dads/",
-      "fixed": true
-    },
-    {
-      "class": "sources",
       "check": "quote_moved",
       "severity": "warning",
       "term": "accuracy",
@@ -351,6 +342,24 @@
     },
     {
       "class": "sources",
+      "check": "quote_moved",
+      "severity": "warning",
+      "term": "quantitative",
+      "message": "quoted passage on https://en.wiktionary.org/wiki/quantitative has changed but still matches, and no snapshot carries it verbatim: “Of a measurements and data types: based on some quantity or number rather than o…”",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
+      "check": "dead_link",
+      "severity": "error",
+      "term": "implicit-scope",
+      "message": "source https://news.ycombinator.com/item?id=2864317 returned HTTP 429",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
       "check": "dead_link",
       "severity": "error",
       "term": "noumena",
@@ -388,10 +397,10 @@
   ],
   "summary": {
     "errors": 11,
-    "warnings": 31,
+    "warnings": 32,
     "accepted": 0,
-    "fixable": 29,
-    "fixed": 29
+    "fixable": 28,
+    "fixed": 28
   },
   "clean": false
 }
