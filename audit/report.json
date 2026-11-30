@@ -129,7 +129,7 @@
       "check": "quote_moved",
       "severity": "warning",
       "term": "integrity",
-      "message": "quoted passage on http://en.wiktionary.org/wiki/integrity has changed but still matches; the snapshot https://web.archive.org/web/20150111145303/http://en.wiktionary.org/wiki/integrity carries it verbatim: “(aviation) The ability of a system to provide timely warnings to users when they…”",
+      "message": "quoted passage on http://en.wiktionary.org/wiki/integrity has changed but still matches; the snapshot https://web.archive.org/web/20150111145303/http://en.wiktionary.org/wiki/integrity carries it verbatim: “(cryptography) With regards to data encryption, ensuring that information is not…”",
       "fix": "pin the archived copy https://web.archive.org/web/20150111145303/http://en.wiktionary.org/wiki/integrity beside the link",
       "fixed": true
     },
@@ -198,10 +198,19 @@
     },
     {
       "class": "sources",
+      "check": "quote_missing",
+      "severity": "error",
+      "term": "signal",
+      "message": "quoted passage no longer found on http://en.wiktionary.org/wiki/signal but is in the snapshot https://web.archive.org/web/20150326135422/http://en.wiktionary.org/wiki/signal: “(of a radio, TV, telephone, internet, etc) An electrical or electromagnetic acti…”",
+      "fix": "pin the archived copy https://web.archive.org/web/20150326135422/http://en.wiktionary.org/wiki/signal beside the link",
+      "fixed": true
+    },
+    {
+      "class": "sources",
       "check": "quote_moved",
       "severity": "warning",
       "term": "signal",
-      "message": "quoted passage on http://en.wiktionary.org/wiki/signal has changed but still matches; the snapshot https://web.archive.org/web/20150326135422/http://en.wiktionary.org/wiki/signal carries it verbatim: “(of a radio, TV, telephone, internet, etc) An electrical or electromagnetic acti…”",
+      "message": "quoted passage on http://en.wiktionary.org/wiki/signal has changed but still matches; the snapshot https://web.archive.org/web/20150326135422/http://en.wiktionary.org/wiki/signal carries it verbatim: “(computing, Unix) A simple interprocess communication used to notify a process o…”",
       "fix": "pin the archived copy https://web.archive.org/web/20150326135422/http://en.wiktionary.org/wiki/signal beside the link",
       "fixed": true
     },
@@ -353,15 +362,6 @@
       "class": "sources",
       "check": "dead_link",
       "severity": "error",
-      "term": "implicit-scope",
-      "message": "source https://news.ycombinator.com/item?id=2864317 returned HTTP 429",
-      "fix": null,
-      "fixed": false
-    },
-    {
-      "class": "sources",
-      "check": "dead_link",
-      "severity": "error",
       "term": "noumena",
       "message": "source https://www.etymonline.com/word/noumenon returned HTTP 403",
       "fix": "replace the link with the archived copy http://web.archive.org/web/20250723185319/https://www.etymonline.com/word/noumenon",
@@ -399,8 +399,8 @@
     "errors": 11,
     "warnings": 32,
     "accepted": 0,
-    "fixable": 28,
-    "fixed": 28
+    "fixable": 29,
+    "fixed": 29
   },
   "clean": false
 }
