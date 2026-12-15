@@ -36,6 +36,15 @@
     },
     {
       "class": "sources",
+      "check": "quote_missing",
+      "severity": "error",
+      "term": "sexual-reproduction",
+      "message": "quoted passage no longer found on http://en.wikipedia.org/wiki/Sexual_reproduction: “Sexual reproduction is the most common life cycle in multicellular eukaryotes, s…”",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
       "check": "quote_moved",
       "severity": "warning",
       "term": "abstract",
@@ -396,7 +405,7 @@
     }
   ],
   "summary": {
-    "errors": 11,
+    "errors": 12,
     "warnings": 32,
     "accepted": 0,
     "fixable": 29,
