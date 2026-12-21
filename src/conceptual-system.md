@@ -12,7 +12,7 @@ A [physical system](./physical-system.md) is often represented by a [model](./mo
 
 ### [Cultural](./culture.md) Definition
 
-<a href="http://en.wiktionary.org/wiki/conceptual" target="_blank">conceptual (wiktionary)</a> <a href="https://web.archive.org/web/20150111161332/http://en.wiktionary.org/wiki/conceptual" target="_blank">(archived 2015-01-11)</a>
+<a href="http://en.wiktionary.org/wiki/conceptual" target="_blank">conceptual (wiktionary)</a> <a href="https://web.archive.org/web/20150111161332/http://en.wiktionary.org/wiki/conceptual" target="_blank">(archived 2015-01-11)</a> <a href="https://web.archive.org/web/20150424025207/http://en.wiktionary.org/wiki/conceptual" target="_blank">(archived 2015-04-24)</a>
 
 > ### Adjective (comparative more conceptual, superlative most conceptual)
 
