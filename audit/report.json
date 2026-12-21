@@ -18,6 +18,33 @@
     },
     {
       "class": "sources",
+      "check": "pin_unreachable",
+      "severity": "warning",
+      "term": "judgement",
+      "message": "quoted passage is not on http://en.wikipedia.org/wiki/Judgement and its pinned copy https://web.archive.org/web/20150111055331/http://en.wikipedia.org/wiki/Judgement (timeout: global) could not be fetched, so the pin was not checked: “Judgement (or judgment) is the evaluation of evidence to make a decision.”",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
+      "check": "pin_unreachable",
+      "severity": "warning",
+      "term": "presence",
+      "message": "quoted passage is not on http://en.wikipedia.org/wiki/Metaphysics_of_presence and its pinned copy https://web.archive.org/web/20150227153830/http://en.wikipedia.org/wiki/Metaphysics_of_presence (timeout: global) could not be fetched, so the pin was not checked: “presence as in a \"now\" and also a presence as in an eternal, always present, as …”",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
+      "check": "quote_missing",
+      "severity": "error",
+      "term": "natural-law",
+      "message": "quoted passage no longer found on http://en.wikipedia.org/wiki/Natural_law but is in the snapshot https://web.archive.org/web/20150213143420/http://en.wikipedia.org/wiki/Natural_law: “Natural law, or the law of nature (Latin: lex naturalis; ius naturale), is a sys…”",
+      "fix": "pin the archived copy https://web.archive.org/web/20150213143420/http://en.wikipedia.org/wiki/Natural_law beside the link",
+      "fixed": true
+    },
+    {
+      "class": "sources",
       "check": "quote_moved",
       "severity": "warning",
       "term": "physical-system",
@@ -54,11 +81,20 @@
     },
     {
       "class": "sources",
+      "check": "pin_unreachable",
+      "severity": "warning",
+      "term": "agree",
+      "message": "quoted passage is not on http://en.wiktionary.org/wiki/agree and its pinned copy https://web.archive.org/web/20150104064627/http://en.wiktionary.org/wiki/agree (timeout: global) could not be fetched, so the pin was not checked: “(intransitive) To harmonize in opinion, statement, or action; to be in unison or…” (+4 more)",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
       "check": "quote_moved",
       "severity": "warning",
       "term": "coercion",
-      "message": "quoted passage on http://en.wiktionary.org/wiki/coerce has changed but still matches; the snapshot https://web.archive.org/web/20150305202954/http://en.wiktionary.org/wiki/coerce carries it verbatim: “(transitive) to use force, threat, fraud, or intimidation in attempt to compel o…”",
-      "fix": "pin the archived copy https://web.archive.org/web/20150305202954/http://en.wiktionary.org/wiki/coerce beside the link",
+      "message": "quoted passage on http://en.wiktionary.org/wiki/coerce has changed but still matches; the snapshot https://web.archive.org/web/20150407063418/http://en.wiktionary.org/wiki/coerce carries it verbatim: “(transitive) to use force, threat, fraud, or intimidation in attempt to compel o…”",
+      "fix": "pin the archived copy https://web.archive.org/web/20150407063418/http://en.wiktionary.org/wiki/coerce beside the link",
       "fixed": true
     },
     {
@@ -69,6 +105,51 @@
       "message": "quoted passage on http://en.wiktionary.org/wiki/coercion has changed but still matches; the snapshot https://web.archive.org/web/20150111161001/http://en.wiktionary.org/wiki/coercion carries it verbatim: “(not countable) Actual or threatened force for the purpose of compelling action …”",
       "fix": "pin the archived copy https://web.archive.org/web/20150111161001/http://en.wiktionary.org/wiki/coercion beside the link",
       "fixed": true
+    },
+    {
+      "class": "sources",
+      "check": "pin_unreachable",
+      "severity": "warning",
+      "term": "concept",
+      "message": "quoted passage is not on http://en.wiktionary.org/wiki/concept and its pinned copy https://web.archive.org/web/20150313100443/http://en.wiktionary.org/wiki/concept (timeout: global) could not be fetched, so the pin was not checked: “(programming) In generic programming, a description of supported operations on a…”",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
+      "check": "quote_missing",
+      "severity": "error",
+      "term": "conceptual-system",
+      "message": "quoted passage no longer found on http://en.wiktionary.org/wiki/conceptual but is in the snapshot https://web.archive.org/web/20150424025207/http://en.wiktionary.org/wiki/conceptual: “Of, or relating to concepts or mental conception; existing in the imagination \"W…”",
+      "fix": "pin the archived copy https://web.archive.org/web/20150424025207/http://en.wiktionary.org/wiki/conceptual beside the link",
+      "fixed": true
+    },
+    {
+      "class": "sources",
+      "check": "pin_unreachable",
+      "severity": "warning",
+      "term": "consciousness",
+      "message": "quoted passage is not on http://en.wiktionary.org/wiki/conscious and its pinned copy https://web.archive.org/web/20130103131817/http://en.wiktionary.org/wiki/conscious (timeout: global) could not be fetched, so the pin was not checked: “Aware of one's own existence; aware of one's own awareness. \"Only highly intelli…”",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
+      "check": "pin_unreachable",
+      "severity": "warning",
+      "term": "context",
+      "message": "quoted passage is not on http://en.wiktionary.org/wiki/context and its pinned copy https://web.archive.org/web/20150107111820/http://en.wiktionary.org/wiki/context (timeout: global) could not be fetched, so the pin was not checked: “The surroundings, circumstances, environment, background or settings that determ…”",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
+      "check": "pin_unreachable",
+      "severity": "warning",
+      "term": "create",
+      "message": "quoted passage is not on http://en.wiktionary.org/wiki/create and its pinned copy https://web.archive.org/web/20180111134651/http://en.wiktionary.org/wiki/create (timeout: global) could not be fetched, so the pin was not checked: “(transitive) To put into existence. \"According to the Bible, God created the uni…”",
+      "fix": null,
+      "fixed": false
     },
     {
       "class": "sources",
@@ -371,6 +452,15 @@
       "class": "sources",
       "check": "dead_link",
       "severity": "error",
+      "term": "implicit-scope",
+      "message": "source https://news.ycombinator.com/item?id=2864317 returned HTTP 429",
+      "fix": null,
+      "fixed": false
+    },
+    {
+      "class": "sources",
+      "check": "dead_link",
+      "severity": "error",
       "term": "noumena",
       "message": "source https://www.etymonline.com/word/noumenon returned HTTP 403",
       "fix": "replace the link with the archived copy http://web.archive.org/web/20250723185319/https://www.etymonline.com/word/noumenon",
@@ -402,14 +492,23 @@
       "message": "source https://www.etymonline.com/word/project returned HTTP 403",
       "fix": "replace the link with the archived copy http://web.archive.org/web/20260825183737/https://www.etymonline.com/word/project",
       "fixed": true
+    },
+    {
+      "class": "sources",
+      "check": "archive_unavailable",
+      "severity": "warning",
+      "term": "web.archive.org",
+      "message": "the archive host web.archive.org was unavailable for this run (timeout: global); 10 pinned snapshots could not be read, and no archived copy could answer for a dead link or a lost quote — the sources class ran without its fallback, so a clean-looking result this week is not evidence the sources are well",
+      "fix": null,
+      "fixed": false
     }
   ],
   "summary": {
-    "errors": 12,
-    "warnings": 32,
+    "errors": 15,
+    "warnings": 40,
     "accepted": 0,
-    "fixable": 29,
-    "fixed": 29
+    "fixable": 31,
+    "fixed": 31
   },
   "clean": false
 }
